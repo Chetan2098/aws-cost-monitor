@@ -1,3 +1,5 @@
-echo "__pycache__/" >> .gitignore
-echo "*.pyc" >> .gitignore
-.terraform/*
+__pycache__/
+*.pyc
+**/.terraform/
+**/.terraform/*
+**/packages/
